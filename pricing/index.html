@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chatwoot Pricing Page Demo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+    }
+    h1, h2 {
+      text-align: center;
+    }
+    table {
+      width: 80%;
+      margin: 20px auto;
+      border-collapse: collapse;
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 16px;
+      text-align: center;
+    }
+    th {
+      background-color: #f4f4f4;
+    }
+    tr:hover {
+      background-color: #f9f9f9;
+    }
+    .price {
+      font-size: 1.5em;
+      font-weight: bold;
+      color: #2b7a78;
+    }
+  </style>
+</head>
+<body>
+  <h1>Chatwoot Integration Test</h1>
+  <p>If everything works, you should see the Chatwoot widget appear in the bottom corner.</p>
+
+  <h2>Pricing Plans (Demo)</h2>
+  <table>
+    <tr>
+      <th>Plan</th>
+      <th>Features</th>
+      <th>Price</th>
+    </tr>
+    <tr>
+      <td>Free</td>
+      <td>Basic live chat • 1 inbox • Community support</td>
+      <td class="price">$0 / month</td>
+    </tr>
+    <tr>
+      <td>Pro</td>
+      <td>Unlimited inboxes • Email integration • Advanced reports</td>
+      <td class="price">$29 / month</td>
+    </tr>
+    <tr>
+      <td>Enterprise</td>
+      <td>Custom SLA • Dedicated support • On-premise deployment</td>
+      <td class="price">Contact Us</td>
+    </tr>
+  </table>
+
+  <script>
+    (function(d,t) {
+      var BASE_URL="https://chatwoot.0own.com";
+      var g=d.createElement(t),s=d.getElementsByTagName(t)[0];
+      g.src=BASE_URL+"/packs/js/sdk.js";
+      g.async = true;
+      s.parentNode.insertBefore(g,s);
+      g.onload=function(){
+        window.chatwootSDK.run({
+          websiteToken: 'GXULLuPtXfjgbW2qGN6b2szD',
+          baseUrl: BASE_URL
+        })
+      }
+    })(document,"script");
+  </script>
+</body>
+</html>
